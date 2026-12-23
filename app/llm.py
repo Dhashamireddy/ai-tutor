@@ -17,8 +17,10 @@ def _post(url, payload, headers=None):
     try:
         r = httpx.post(url, json=payload, headers=headers, timeout=180)
         r.raise_for_status()
+    except httpx.HTTPStatusError as e:
+        raise ModelError(f"HTTP {e.response.status_code}: {e.response.text[:500]}") from e
     except httpx.HTTPError as e:
-        raise ModelError(f"Model service failed: {e}") from e
+        raise ModelError(f"Could not connect: {e}") from e
     return r.json()
 
 

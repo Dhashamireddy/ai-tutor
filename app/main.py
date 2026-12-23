@@ -12,7 +12,8 @@ image_index = None   # built on first use
 
 @app.exception_handler(llm.ModelError)
 def model_down(request, exc):
-    return JSONResponse({"detail": "The model is unavailable. Is Ollama running?"}, 503)
+    print(f"ModelError (provider={llm.PROVIDER}): {exc}", flush=True)
+    return JSONResponse({"detail": "The model is unavailable. Please try again shortly."}, 503)
 
 
 def get_images():
