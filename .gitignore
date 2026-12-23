@@ -2,3 +2,6 @@
 data/*/
 .env
 __pycache__/
+Sound.pdf
+out.txt
+chunks.txt
