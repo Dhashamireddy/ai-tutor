@@ -5,3 +5,8 @@ __pycache__/
 Sound.pdf
 out.txt
 chunks.txt
+
+Sound.pdf
+out.txt
+chunks.txt
+.DS_Store
