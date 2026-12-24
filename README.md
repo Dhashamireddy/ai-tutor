@@ -2,6 +2,9 @@
 
 Upload a chapter PDF and ask questions. The tutor answers from the chapter and shows at most one matching diagram.
 
+#Demo Video 
+https://drive.google.com/file/d/1TGSoSHau159Ue036MkiAOuTHMiX550t6/view?usp=sharing
+
 ## Run locally
 
 You need Python 3.10+, Git, [Ollama](https://ollama.com) and the chapter PDF (`Sound.pdf`, not included in this repo).
